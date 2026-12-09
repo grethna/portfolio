@@ -1,5 +1,6 @@
 import WorkTimeline from "../../components/WorkTimeline";
 import {experiences} from "../../data/experience";
+import { assetPath } from "../../lib/assetPath";
 
 export const metadata = {
   title: "Portfolio - About",
@@ -11,7 +12,7 @@ export default function About() {
   return (
     <main className="page">
       <section className="hero">
-        <img className="avatar" src="/me.png" alt="Caden Brisko" />
+        <img className="avatar" src={assetPath("/me.png")} alt="Grethna Chavez Toledo" />
         <h1 className="hero-title">About me</h1>
         <p className="hero-subtitle">
           A short version of who I am and what I am working on.
@@ -19,10 +20,10 @@ export default function About() {
       </section>
 
       <div className="about-grid">
-        <img className="about-photo" src="/me.png" alt="Caden Brisko" />
+        <img className="about-photo" src={assetPath("/me.png")} alt="Grethna Chavez Toledo" />
         <div className="about-body">
           <p>
-            I am Caden Brisko, an information technology student at Ensign College
+            I am Grethna Chavez Toledo, an information technology student at Ensign College
             in Salt Lake City. I spend most of my time learning how networks,
             operating systems, and web development fit together, and then applying
             that to problems I actually have.

@@ -4,6 +4,7 @@ import CurrentFocusWidget from "../components/CurrentFocusWidget";
 import WorkWidget from "../components/WorkWidget";
 import SkillsWidget from "../components/SkillsWidget";
 import {experiences} from "../data/experience";
+import { assetPath } from "../lib/assetPath";
 
 
 export const metadata = {
@@ -54,8 +55,8 @@ export default function Home() {
         <div className="mb-12 flex flex-col items-start">
           <img
             className="mb-5 h-14 w-14 rounded-full border-2 border-white object-cover shadow-sm dark:border-zinc-800"
-            src="/me.png"
-            alt="Caden Brisko"
+            src={assetPath("/me.png")}
+            alt="Grethna Chavez Toledo"
             width="56"
             height="56"
           />
@@ -66,7 +67,7 @@ export default function Home() {
             id="intro-title"
             className="max-w-2xl text-left text-4xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-5xl"
           >
-            Caden Brisko
+            Grethna Chavez Toledo
           </h1>
           <p className="mt-4 max-w-2xl text-left text-base leading-7 text-zinc-600 dark:text-zinc-300">
             I like building small tools that make daily life easier, and I am
@@ -76,7 +77,7 @@ export default function Home() {
             <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://github.com/CBrisko" target="_blank" rel="noreferrer">
               GitHub
             </a>
-            <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://www.linkedin.com/in/caden-brisko/" target="_blank" rel="noreferrer">
+            <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://www.linkedin.com/in/grethna-chavez-toledo-53518245/" target="_blank" rel="noreferrer">
               LinkedIn
             </a>
             <Link className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="/about">
@@ -90,7 +91,7 @@ export default function Home() {
             <h2 id="latest-title" className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-white">
               Latest
             </h2>
-            <a className="text-sm font-medium text-teal-700 transition hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200" href="/projects">
+            <a className="text-sm font-medium text-teal-700 transition hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200" href="/portfolio/projects/">
               View projects <span aria-hidden="true">↗</span>
             </a>
           </div>

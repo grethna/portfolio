@@ -14,8 +14,8 @@ const roboto = Roboto({
 });
 
 export const metadata = {
-  title: "Caden Brisko — Portfolio",
-  description: "Portfolio of Caden Brisko: home, about, projects, and tools I use.",
+  title: "Grethna Chavez Toledo — Portfolio",
+  description: "Portfolio of Grethna Chavez Toledo: home, about, projects, and tools I use.",
 };
 
 const navOptions = [
@@ -27,7 +27,7 @@ const navOptions = [
 
 const footerLinks = [
   { title: "GitHub", url: "https://github.com/CBrisko" },
-  { title: "LinkedIn", url: "https://www.linkedin.com/in/caden-brisko/" },
+  { title: "LinkedIn", url: "https://www.linkedin.com/in/grethna-chavez-toledo-53518245/" },
   { title: "Email", url: "mailto:caden.brisko@example.com" },
 ];
 
@@ -37,8 +37,8 @@ export default function RootLayout({ children }) {
       <body className={roboto.className}>
         <ThemeProvider>
           <header className="mx-auto mb-7 flex w-full max-w-[1100px] items-center justify-between gap-4 px-5 pt-5 sm:px-8 lg:px-10">
-            <Link href="/" className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white" aria-label="Caden Brisko home">
-              Caden Brisko<span className="text-teal-600 dark:text-teal-300">.</span>
+            <Link href="/" className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white" aria-label="Grethna Chavez Toledo home">
+              Grethna Chavez Toledo<span className="text-teal-600 dark:text-teal-300">.</span>
             </Link>
             <div className="flex items-center gap-3 sm:gap-5">
               <Navbar options={navOptions} />

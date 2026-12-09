@@ -1,3 +1,5 @@
+import { assetPath } from "../../lib/assetPath";
+
 export const metadata = {
   title: "Portfolio - Uses",
   description: "Software, hardware, and tools I use for my projects.",
@@ -105,7 +107,7 @@ export default function Uses() {
                   <span className="uses-logo-tile">
                     <img
                       className="uses-logo"
-                      src={item.logo}
+                      src={assetPath(item.logo)}
                       alt=""
                       width="32"
                       height="32"

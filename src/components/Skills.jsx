@@ -1,3 +1,5 @@
+import { assetPath } from "../lib/assetPath";
+
 const SKILLS = [
   { name: "Python", level: "Beginner", percent: 25, icon: "/skills/python.svg" },
   { name: "Google Colab", level: "Beginner", percent: 25, icon: "/skills/colab.svg" },
@@ -10,7 +12,7 @@ const SkillItem = ({ name, level, percent, icon }) => (
     className="flex items-center gap-3 border-t border-[color:var(--border-subtle)] py-3 first:border-t-0"
     data-testid="skillItem"
   >
-    <img src={icon} alt="" className="h-7 w-7 object-contain" />
+    <img src={assetPath(icon)} alt="" className="h-7 w-7 object-contain" />
 
     <div className="w-28">
       <p className="text-sm font-medium">{name}</p>
