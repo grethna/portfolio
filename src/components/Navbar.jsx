@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 export default function Navbar({ options }) {
@@ -12,13 +13,13 @@ export default function Navbar({ options }) {
       <ul className="navbar-links">
         {options.map((option) => (
           <li key={option.path}>
-            <a
+            <Link
               className={`nav-link${isActive(option.path) ? " active" : ""}`}
               href={option.path}
               aria-current={isActive(option.path) ? "page" : undefined}
             >
               {option.label}
-            </a>
+            </Link>
           </li>
         ))}
       </ul>
@@ -28,7 +29,7 @@ export default function Navbar({ options }) {
         <ul className="nav-menu-list">
           {options.map((option) => (
             <li key={option.path}>
-              <a href={option.path}>{option.label}</a>
+              <Link href={option.path}>{option.label}</Link>
             </li>
           ))}
         </ul>

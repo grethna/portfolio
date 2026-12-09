@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ArticleCard from "../components/ArticleCard";
 import CurrentFocusWidget from "../components/CurrentFocusWidget";
 import WorkWidget from "../components/WorkWidget";
@@ -78,9 +79,9 @@ export default function Home() {
             <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://www.linkedin.com/in/caden-brisko/" target="_blank" rel="noreferrer">
               LinkedIn
             </a>
-            <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="/about">
+            <Link className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="/about">
               About me
-            </a>
+            </Link>
           </nav>
         </div>
 

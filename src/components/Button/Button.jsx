@@ -32,7 +32,14 @@ export const Button = (
 
   if (href) {
     return (
-      <Link href={disabled ? '' : href} onClick={handleClick} className={classes} {...props}>
+      <Link
+        href={href}
+        onClick={disabled ? undefined : handleClick}
+        aria-disabled={disabled || undefined}
+        tabIndex={disabled ? -1 : undefined}
+        className={classes}
+        {...props}
+      >
         {children}
       </Link>
     );
