@@ -23,6 +23,5 @@
     "**/node_modules": true,
     "**/package-lock.json": true
   },
-  "terminal.integrated.defaultProfile.linux": "zsh",
-  "python-envs.defaultEnvManager": "ms-python.python:system"
+  "terminal.integrated.defaultProfile.linux": "zsh"
 }

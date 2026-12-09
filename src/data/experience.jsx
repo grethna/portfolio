@@ -1,24 +1,12 @@
-export const experiences = 
-[
-  {
-    organization: "Ensign College",
-    jobTitle: "Information Technology Intern",
-    startYear: "2026",
-    endYear: "current",
-    logo: "/ensign.svg",
-  },
-  {
-    organization: "Café Zupas",
-    jobTitle: "Shift Lead",
-    startYear: "2024",
-    endYear: "current",
-    logo: "/zupas.svg",
-  },
-  {
-    organization: "Snowbasin",
-    jobTitle: "Ski School Instructor",
-    startYear: "2023",
-    endYear: "2025",
-    logo: "/snowbasin.svg",
-  },
+export const experiences = [
+  { organization: "Ensign College", jobTitle: "Student Academic Advisor", startYear: "2026", endYear: "current", logo: "/ensign.svg", description: "Support students, answer inquiries, connect them with academic resources, and maintain confidential records using Outlook, Teams, CRM, and PeopleSoft." },
+  { organization: "Brigham Young University", jobTitle: "Dining and Building Operations", startYear: "2024", endYear: "2026", description: "Coordinated operations teams, reported maintenance and custodial data, identified trends, and contributed to a 20% improvement in building efficiency." },
+  { organization: "Municipalidad Distrital de Ate", jobTitle: "Service Provider - Scheduling and Public Inquiries", startYear: "2024", endYear: "2024", description: "Managed scheduling, public inquiries, records, evidence, and session materials for municipal counselors." },
+  { organization: "AS Eficiencia Inmobiliaria S.A.C", jobTitle: "Administrative Assistant", startYear: "2022", endYear: "2023", description: "Visualized sales KPIs, integrated customer insights, and consolidated sales pipelines and operational data for faster decisions." },
+  { organization: "Toscano Group / T&S Logistic Operator", jobTitle: "Commercial Assistant - Supply Chain", startYear: "2022", endYear: "2022", description: "Produced logistics reports, validated shipment data, and analyzed inventory, orders, and delivery timelines." },
+  { organization: "Sibarita Group", jobTitle: "Processing Assistant", startYear: "2017", endYear: "2017", description: "Ensured secure and efficient payment processing, reducing transfer errors and saving 20% over six months." },
+  { organization: "Sanatu / Deligreth", jobTitle: "Freelance Experiential Learning Project", startYear: "2018", endYear: "2021", description: "Built supplier partnerships and designed a delivery-app prototype with route mapping and coordinated order flows." },
+  { organization: "Pre-Professional Practice - Logistics", jobTitle: "Practitioner", startYear: "2014", endYear: "2014", description: "Supported logistics compliance and optimized contracts for greater efficiency." },
+  { organization: "Pre-Professional Practice - Warehouse", jobTitle: "Practitioner", startYear: "2012", endYear: "2012", description: "Tracked warehouse attendance and managed daily inventory handling." },
+  { organization: "The Church of Jesus Christ of Latter-day Saints", jobTitle: "Volunteer Representative", startYear: "2014", endYear: "2016", description: "Served as a full-time missionary in Santiago, Chile." },
 ];

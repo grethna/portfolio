@@ -15,13 +15,15 @@ export default function WorkWidget({ title, content, experiences }) {
             key={experience.organization}
             data-testid={`workWidgetItem${index}`}
           >
-            <img
-              className="h-9 w-9 shrink-0 rounded-lg bg-zinc-50 object-contain p-1 dark:bg-zinc-800"
-              src={assetPath(experience.logo)}
-              alt={`${experience.organization} logo`}
-              width="36"
-              height="36"
-            />
+            {experience.logo && (
+              <img
+                className="h-9 w-9 shrink-0 rounded-lg bg-zinc-50 object-contain p-1 dark:bg-zinc-800"
+                src={assetPath(experience.logo)}
+                alt={`${experience.organization} logo`}
+                width="36"
+                height="36"
+              />
+            )}
             <div className="min-w-0">
               <h3 className="truncate text-sm font-semibold text-zinc-900 dark:text-zinc-100" data-testid={`workWidgetItemTitle${index}`}>
                 {experience.organization}
