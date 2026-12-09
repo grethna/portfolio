@@ -14,27 +14,19 @@ export const metadata = {
 
 const articles = [
   {
-    date: "Nov 2026",
-    dateTime: "2026-11",
-    title: "Building an AI assistant for my home",
+    date: "2021",
+    dateTime: "2021",
+    title: "Deligreth delivery app prototype",
     content:
-      "I run a self-hosted assistant on a Mac mini that manages calendars, reminders, smart-home devices, and my course work. Everything stays on my own network instead of going through a cloud service.",
+      "I designed a delivery-app prototype for Deligreth with route mapping and coordinated order flows to make local deliveries easier to organize.",
     link: "/projects",
   },
   {
-    date: "Oct 2026",
-    dateTime: "2026-10",
-    title: "A magic mirror for the ski hill",
+    date: "2018–2021",
+    dateTime: "2018/2021",
+    title: "Sanatu supplier partnerships",
     content:
-      "I turned a Raspberry Pi and a cheap display into a mirror that shows the weather, my lift ticket, and the bus schedule for the next morning, so I can get to the mountain on time.",
-    link: "/projects",
-  },
-  {
-    date: "Sep 2026",
-    dateTime: "2026-09",
-    title: "From Arduino to HomeKit",
-    content:
-      "I wired sensors to a microcontroller and bridged them into HomeKit, so the lights, garage, and temperature readings all end up in one app I can check from my phone.",
+      "I built supplier partnerships through the Sanatu and Deligreth project, connecting the business side of the work with practical delivery operations.",
     link: "/projects",
   },
 ];
@@ -42,10 +34,10 @@ const articles = [
 
 
 const skills = [
-  { name: "HTML5", icon: "/html5.png", proficiency: 90 },
-  { name: "CSS3", icon: "/css3.png", proficiency: 85 },
-  { name: "JavaScript", icon: "/javascript.png", proficiency: 70 },
-  { name: "Git & GitHub", icon: "/gt.png", proficiency: 75 },
+  { name: "Python & SQL", icon: "/javascript.png", proficiency: 80 },
+  { name: "Power BI & Tableau", icon: "/css3.png", proficiency: 80 },
+  { name: "Excel & data analysis", icon: "/html5.png", proficiency: 90 },
+  { name: "AWS, GitHub & GitLab", icon: "/gt.png", proficiency: 75 },
 ];
 
 export default function Home() {
@@ -61,7 +53,7 @@ export default function Home() {
             height="56"
           />
           <p className="mb-2 text-sm font-medium text-zinc-500 dark:text-zinc-400">
-            Information technology student
+            Business Intelligence student
           </p>
           <h1
             id="intro-title"
@@ -70,11 +62,11 @@ export default function Home() {
             Grethna Chavez Toledo
           </h1>
           <p className="mt-4 max-w-2xl text-left text-base leading-7 text-zinc-600 dark:text-zinc-300">
-            I like building small tools that make daily life easier, and I am
-            learning in public along the way.
+            I combine business intelligence, supply chain experience, and data
+            analysis to improve operations, inventory, and logistics decisions.
           </p>
           <nav className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm" aria-label="Profile links">
-            <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://github.com/CBrisko" target="_blank" rel="noreferrer">
+            <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://github.com/grethna" target="_blank" rel="noreferrer">
               GitHub
             </a>
             <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://www.linkedin.com/in/grethna-chavez-toledo-53518245/" target="_blank" rel="noreferrer">
@@ -91,9 +83,9 @@ export default function Home() {
             <h2 id="latest-title" className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-white">
               Latest
             </h2>
-            <a className="text-sm font-medium text-teal-700 transition hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200" href="/portfolio/projects/">
+            <Link className="text-sm font-medium text-teal-700 transition hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200" href="/projects">
               View projects <span aria-hidden="true">↗</span>
-            </a>
+            </Link>
           </div>
           <div className="divide-y divide-zinc-200 dark:divide-white/10">
             {articles.map((article) => (
@@ -106,7 +98,7 @@ export default function Home() {
       <aside className="min-w-0 space-y-5" aria-label="Portfolio details">
         <CurrentFocusWidget
           title="What I’m doing"
-          content="Studying information technology at Ensign College and building practical projects with software, hardware, and home automation."
+          content="I’m studying Business Intelligence at Ensign College and developing my personal projects, Deligreth and Sanatu, with a focus on supplier partnerships, delivery planning, and data-informed operations."
           link="/projects"
         />
         <WorkWidget

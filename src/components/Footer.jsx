@@ -31,7 +31,7 @@ export default function Footer({ links }) {
           </li>
         ))}
       </ul>
-      <p className="copyright">© {new Date().getFullYear()} Team 0. All rights reserved.</p>
+      <p className="copyright">© {new Date().getFullYear()} Grethna Chavez Toledo. All rights reserved.</p>
     </footer>
   );
 }
