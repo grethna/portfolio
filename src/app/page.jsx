@@ -62,8 +62,10 @@ export default function Home() {
             Grethna Chavez Toledo
           </h1>
           <p className="mt-4 max-w-2xl text-left text-base leading-7 text-zinc-600 dark:text-zinc-300">
-            I combine business intelligence, supply chain experience, and data
-            analysis to improve operations, inventory, and logistics decisions.
+            Business Intelligence candidate with experience in supply chain,
+            operations, reporting, and data analysis. I use Excel, SQL, Python,
+            Power BI, and Tableau to turn complex information into clear
+            insights and improve inventory, logistics, and operational decisions.
           </p>
           <nav className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm" aria-label="Profile links">
             <a className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-teal-700 dark:text-zinc-300 dark:decoration-zinc-600 dark:hover:text-teal-300" href="https://github.com/grethna" target="_blank" rel="noreferrer">
